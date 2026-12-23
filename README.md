@@ -7,7 +7,7 @@ Personal portfolio of **Abhi Jaswal**, MBA (Data Science & AI) student at Lovely
 - **About:** how a mechanical engineering and supply chain background led to data science and AI
 - **Experience:** Supply Chain Management Executive and SCM Intern, Euler Motors (Delhi)
 - **Projects:**
-  - EV Market Analysis Using Machine Learning (Python, EDA, forecasting with lag features)
+  - EV Market Analysis Using Machine Learning (in progress; Python, EDA, forecasting with lag features)
   - [Vital-Flow](https://github.com/jaswalabhi33-rgb/Vital-Flow), a calorie measurement web app
   - Cling Accessories, LPU Project Growth (200 units sold, ₹21,000 revenue)
   - Electric Vehicle Prototype Development, Chitkara University
@@ -27,7 +27,7 @@ Open `index.html` in any browser.
 1. Push this repository to GitHub.
 2. Go to **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
-4. After a minute your site is live at `https://<your-username>.github.io/<repository-name>/`.
+4. After publishing, your site is available at [https://jaswalabhi33-rgb.github.io/abhi_portfolio/](https://jaswalabhi33-rgb.github.io/abhi_portfolio/).
 
 ## Contact
 
